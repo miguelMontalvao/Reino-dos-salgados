@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-wine-950: #24030a;
+  --color-wine-900: #3a050c;
+  --color-wine-800: #5e0b15;
+  --color-wine-700: #7a1220;
+  --color-wine-600: #96192a;
+  --color-gold-300: #ffe08a;
+  --color-gold-400: #ffd04d;
+  --color-gold-500: #f5b70a;
+  --color-gold-600: #d99a00;
+  --color-cream-50: #fffaf0;
+  --color-cream-100: #fff4de;
+  --color-cream-200: #f5e6c8;
+  --color-crust: #c9741c;
+  --color-ifood: #ea1d2c;
+  --color-noventa: #ffdd00;
+  --color-zap: #25d366;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-royal: 'Cinzel', Georgia, serif;
+  --font-sans: 'Poppins', system-ui, sans-serif;
+
+  --animate-marquee: marquee 28s linear infinite;
+  --animate-spin-slow: spin 60s linear infinite;
+  --animate-shine: shine 3.2s ease-in-out infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes shine {
+    0%,
+    60% {
+      transform: translateX(-120%) skewX(-20deg);
+    }
+    100% {
+      transform: translateX(220%) skewX(-20deg);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--color-wine-900);
+  color: var(--color-cream-100);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-gold-500);
+  color: var(--color-wine-900);
+}
+
+/* Raios dourados girando atrás do mascote */
+.royal-rays {
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgb(245 183 10 / 0.28) 0deg 6deg,
+    transparent 6deg 18deg
+  );
+  mask-image: radial-gradient(circle, #000 18%, transparent 68%);
+  -webkit-mask-image: radial-gradient(circle, #000 18%, transparent 68%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(180deg, #ffe08a 0%, #f5b70a 55%, #d99a00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee,
+  .animate-spin-slow,
+  .animate-shine {
+    animation: none !important;
+  }
+}
