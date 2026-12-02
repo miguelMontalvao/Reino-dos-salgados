@@ -65,8 +65,8 @@ export function Menu() {
                 src={hotdog}
                 alt="Dois cachorros-quentes com batata palha e refrigerante"
                 loading="lazy"
-                width={240}
-                height={240}
+                width={1000}
+                height={1000}
                 whileHover={{ scale: 1.05 }}
                 transition={{ duration: 0.6 }}
                 className="size-full object-cover"
