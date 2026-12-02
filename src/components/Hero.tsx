@@ -122,8 +122,8 @@ export function Hero() {
           <motion.img
             src={logo}
             alt="Logo Reino dos Salgados: uma coxinha coroada sentada no trono"
-            width={608}
-            height={608}
+            width={800}
+            height={800}
             fetchPriority="high"
             initial={{ opacity: 0, scale: 0.6, rotate: -8 }}
             animate={{ opacity: 1, scale: 1, rotate: 0, y: [0, -14, 0] }}
